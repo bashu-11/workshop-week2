@@ -1,0 +1,14 @@
+/Users/bashu/Downloads/WorkShop2/Task6/Task6/bin/Debug/net9.0/Task6
+/Users/bashu/Downloads/WorkShop2/Task6/Task6/bin/Debug/net9.0/Task6.deps.json
+/Users/bashu/Downloads/WorkShop2/Task6/Task6/bin/Debug/net9.0/Task6.runtimeconfig.json
+/Users/bashu/Downloads/WorkShop2/Task6/Task6/bin/Debug/net9.0/Task6.dll
+/Users/bashu/Downloads/WorkShop2/Task6/Task6/bin/Debug/net9.0/Task6.pdb
+/Users/bashu/Downloads/WorkShop2/Task6/Task6/obj/Debug/net9.0/Task6.GeneratedMSBuildEditorConfig.editorconfig
+/Users/bashu/Downloads/WorkShop2/Task6/Task6/obj/Debug/net9.0/Task6.AssemblyInfoInputs.cache
+/Users/bashu/Downloads/WorkShop2/Task6/Task6/obj/Debug/net9.0/Task6.AssemblyInfo.cs
+/Users/bashu/Downloads/WorkShop2/Task6/Task6/obj/Debug/net9.0/Task6.csproj.CoreCompileInputs.cache
+/Users/bashu/Downloads/WorkShop2/Task6/Task6/obj/Debug/net9.0/Task6.dll
+/Users/bashu/Downloads/WorkShop2/Task6/Task6/obj/Debug/net9.0/refint/Task6.dll
+/Users/bashu/Downloads/WorkShop2/Task6/Task6/obj/Debug/net9.0/Task6.pdb
+/Users/bashu/Downloads/WorkShop2/Task6/Task6/obj/Debug/net9.0/Task6.genruntimeconfig.cache
+/Users/bashu/Downloads/WorkShop2/Task6/Task6/obj/Debug/net9.0/ref/Task6.dll
